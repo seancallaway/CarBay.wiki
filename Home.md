@@ -1,6 +1,6 @@
 # Service Specifications
 
-- Auction
+- [Auction](Auction-Service-Spec)
 - Bid
 - Identity
 - Notification
