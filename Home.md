@@ -4,5 +4,5 @@
 - Bid
 - Identity
 - Notification
-- Search
+- [Search](Spec/Search-Service)
 
