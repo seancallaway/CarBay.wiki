@@ -6,9 +6,9 @@ RabbitMQ Service Bus
 
 # API Endpoints
 
-| METHOD | ENDPOINT         | Controller     | PUBLIC? |
-|--------|------------------|----------------|---------|
-| GET    | api/search?query | Search         | Yes     |
+| METHOD | ENDPOINT              | Controller     | PUBLIC? |
+|--------|-----------------------|----------------|---------|
+| GET    | api/search?searchTerm | Search         | Yes     |
 
 # Schemas
 
